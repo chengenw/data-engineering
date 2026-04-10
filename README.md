@@ -9,7 +9,7 @@ A collection of data engineering projects demonstrating hand-on experience with 
 - **Real-Time Streaming Pipeline** – Developed a Kafka + Spark Structured Streaming + Delta Lake pipeline to process simulated event streams, demonstrating event-time processing, watermarking, and idempotent writes.  
   [GitHub link](https://github.com/chengenw/kafka-spark-delta)
 
-- **Airflow ETL Examples** – A set of tutorial and experimental DAGs demonstrating core Airflow features, PostgreSQL integration, and modular ETL design.  
+- **Airflow ETL Experiments** – A set of experimental DAGs demonstrating core Airflow features, PostgreSQL integration, and modular ETL design.  
   [GitHub link](https://github.com/chengenw/airflow)
 
 - **Terraform on GCP** – Provisioned and managed cloud resources using Terraform as a hands-on exercise.  
